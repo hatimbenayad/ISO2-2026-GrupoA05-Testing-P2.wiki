@@ -55,7 +55,7 @@ Evaluates a student profile (`gpa`, `familyIncome`, `campusDistanceKm`, `disabil
 
 ## Step 2 Deliverable — Theory PDF
 
-* **Report File:** [`docs/ISO2-2026-GrupoA05-Testing-P2.pdf`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2/blob/hotfix/docs/ISO2-2026-GrupoA05-Testing-P2.pdf) *(upload `ISO2-2026-GrupoA05-Testing-P2.pdf` to `docs/` on `hotfix` or update this link)*
+* **Report File:** [`docs/ISO2-2026-GrupoA05-Testing-P2.pdf`](https://github.com/hatimbenayad/ISO2-2026-GrupoA05-Testing-P2/blob/hotfix/docs/ISO2-2026-GrupoA05-Testing-P2.pdf)
 * **Authors:** Pair 3 — Beyza Nur Balota & Berke Taha Özdemir (verified against `develop` commit `63676aa`, 54 mutants analyzed, 53/53 killable mutants killed by BVA + Error Guessing).
 
 ---
