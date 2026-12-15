@@ -64,6 +64,8 @@ Evaluates a student profile (`gpa`, `familyIncome`, `campusDistanceKm`, `disabil
 
 Executed via `mvn clean verify` on branch `hotfix` (commit `379f40c`, JUnit Jupiter `5.10.2`, JaCoCo `0.8.12`, minimum line coverage gate `80%`):
 
+> **Branching Note:** All Step 3 JUnit 5 suites (`120` tests) and the Step 2 Theory PDF (`docs/ISO2-2026-GrupoA05-Testing-P2.pdf`) reside on the dedicated `hotfix` branch (`0f78fab` / `379f40c`). `PR #7` (`7afc2e3`) also integrated the verified JUnit test suite into `develop` while the Theory PDF remains exclusively on `hotfix`.
+
 * **Tests Run:** **120 tests** (`0` failures, `0` errors, `0` skipped)
 * **Build Status:** **BUILD SUCCESS** (`All coverage checks have been met.`)
 
